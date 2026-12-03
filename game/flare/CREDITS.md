@@ -1,6 +1,6 @@
 # Flare character and monster art
 
-The hero layers (`avatar/`) and monsters (`enemies/`) in this folder come from the
+The hero layers (`avatar/`), monsters (`enemies/`), ground textures and props (`world/`) in this folder come from the
 **Flare** open-source action RPG (https://flarerpg.org, https://github.com/flareteam/flare-game),
 `mods/fantasycore`.
 
