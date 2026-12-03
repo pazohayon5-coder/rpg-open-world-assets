@@ -1,0 +1,51 @@
+﻿id,name_en,category,weapon_category,armor_category,damage,armor_class,cost_gp,weight
+battleaxe,Battleaxe,weapon,Martial,,1d8,,10,4
+blowgun,Blowgun,weapon,Martial,,1,,10,1
+breastplate,Breastplate,armor,,Medium,,14,400,20
+chain-mail,Chain Mail,armor,,Heavy,,16,75,55
+chain-shirt,Chain Shirt,armor,,Medium,,13,50,20
+club,Club,weapon,Simple,,1d4,,1,2
+crossbow-hand,"Crossbow, hand",weapon,Martial,,1d6,,75,3
+crossbow-heavy,"Crossbow, heavy",weapon,Martial,,1d10,,50,18
+crossbow-light,"Crossbow, light",weapon,Simple,,1d8,,25,5
+dagger,Dagger,weapon,Simple,,1d4,,2,1
+dart,Dart,weapon,Simple,,1d4,,5,0.25
+flail,Flail,weapon,Martial,,1d8,,10,2
+glaive,Glaive,weapon,Martial,,1d10,,20,6
+greataxe,Greataxe,weapon,Martial,,1d12,,30,7
+greatclub,Greatclub,weapon,Simple,,1d8,,2,10
+greatsword,Greatsword,weapon,Martial,,2d6,,50,6
+halberd,Halberd,weapon,Martial,,1d10,,20,6
+half-plate-armor,Half Plate Armor,armor,,Medium,,15,750,40
+handaxe,Handaxe,weapon,Simple,,1d6,,5,2
+hide-armor,Hide Armor,armor,,Medium,,12,10,12
+javelin,Javelin,weapon,Simple,,1d6,,5,2
+lance,Lance,weapon,Martial,,1d12,,10,6
+leather-armor,Leather Armor,armor,,Light,,11,10,10
+light-hammer,Light hammer,weapon,Simple,,1d4,,2,2
+longbow,Longbow,weapon,Martial,,1d8,,50,2
+longsword,Longsword,weapon,Martial,,1d8,,15,3
+mace,Mace,weapon,Simple,,1d6,,5,4
+maul,Maul,weapon,Martial,,2d6,,10,10
+morningstar,Morningstar,weapon,Martial,,1d8,,15,4
+net,Net,weapon,Martial,,,,1,3
+padded-armor,Padded Armor,armor,,Light,,11,5,8
+pike,Pike,weapon,Martial,,1d10,,5,18
+plate-armor,Plate Armor,armor,,Heavy,,18,1500,65
+quarterstaff,Quarterstaff,weapon,Simple,,1d6,,2,4
+rapier,Rapier,weapon,Martial,,1d8,,25,2
+ring-mail,Ring Mail,armor,,Heavy,,14,30,40
+scale-mail,Scale Mail,armor,,Medium,,14,50,45
+scimitar,Scimitar,weapon,Martial,,1d6,,25,3
+shield,Shield,armor,,Shield,,2,10,6
+shortbow,Shortbow,weapon,Simple,,1d6,,25,2
+shortsword,Shortsword,weapon,Martial,,1d6,,10,2
+sickle,Sickle,weapon,Simple,,1d4,,1,2
+sling,Sling,weapon,Simple,,1d4,,1,0
+spear,Spear,weapon,Simple,,1d6,,1,3
+splint-armor,Splint Armor,armor,,Heavy,,17,200,60
+studded-leather-armor,Studded Leather Armor,armor,,Light,,12,45,13
+trident,Trident,weapon,Martial,,1d6,,5,4
+war-pick,War pick,weapon,Martial,,1d8,,5,2
+warhammer,Warhammer,weapon,Martial,,1d8,,15,2
+whip,Whip,weapon,Martial,,1d4,,2,3

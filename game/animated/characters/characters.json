@@ -1,0 +1,125 @@
+{
+ "warrior": {
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "anchor": "bottom-center of the 64px body sits at (96, 160) inside each frame",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/characters/warrior/walk.png",
+    "frames": 9,
+    "fps": 10,
+    "loop": true,
+    "directional": true
+   },
+   "attack": {
+    "file": "assets/animated/characters/warrior/attack.png",
+    "frames": 6,
+    "fps": 14,
+    "loop": false,
+    "directional": true
+   },
+   "hurt": {
+    "file": "assets/animated/characters/warrior/hurt.png",
+    "frames": 6,
+    "fps": 10,
+    "loop": false,
+    "directional": false
+   },
+   "idle": {
+    "file": "assets/animated/characters/warrior/idle.png",
+    "frames": 1,
+    "fps": 1,
+    "loop": true,
+    "directional": true
+   }
+  }
+ },
+ "mage": {
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "anchor": "bottom-center of the 64px body sits at (96, 160) inside each frame",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/characters/mage/walk.png",
+    "frames": 9,
+    "fps": 10,
+    "loop": true,
+    "directional": true
+   },
+   "attack": {
+    "file": "assets/animated/characters/mage/attack.png",
+    "frames": 7,
+    "fps": 14,
+    "loop": false,
+    "directional": true
+   },
+   "hurt": {
+    "file": "assets/animated/characters/mage/hurt.png",
+    "frames": 6,
+    "fps": 10,
+    "loop": false,
+    "directional": false
+   },
+   "idle": {
+    "file": "assets/animated/characters/mage/idle.png",
+    "frames": 1,
+    "fps": 1,
+    "loop": true,
+    "directional": true
+   }
+  }
+ },
+ "guardian": {
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "anchor": "bottom-center of the 64px body sits at (96, 160) inside each frame",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/characters/guardian/walk.png",
+    "frames": 9,
+    "fps": 10,
+    "loop": true,
+    "directional": true
+   },
+   "attack": {
+    "file": "assets/animated/characters/guardian/attack.png",
+    "frames": 6,
+    "fps": 14,
+    "loop": false,
+    "directional": true
+   },
+   "hurt": {
+    "file": "assets/animated/characters/guardian/hurt.png",
+    "frames": 6,
+    "fps": 10,
+    "loop": false,
+    "directional": false
+   },
+   "idle": {
+    "file": "assets/animated/characters/guardian/idle.png",
+    "frames": 1,
+    "fps": 1,
+    "loop": true,
+    "directional": true
+   }
+  }
+ }
+}

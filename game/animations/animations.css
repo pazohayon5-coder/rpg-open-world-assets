@@ -1,0 +1,25 @@
+/* Ready-made animations for the game. Use with any sprite: <img class="sprite anim-idle" src=...> */
+.sprite { image-rendering: pixelated; }
+@keyframes idle-bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-3px) } }
+@keyframes walk-bounce { 0%,100% { transform: translateY(0) scale(1,1) } 25% { transform: translateY(-4px) scale(.97,1.03) } 75% { transform: translateY(-2px) scale(1.03,.97) } }
+@keyframes attack-lunge { 0% { transform: translateX(0) } 30% { transform: translateX(-4px) scale(1.05,.95) } 60% { transform: translateX(10px) } 100% { transform: translateX(0) } }
+@keyframes hit-flash { 0%,100% { filter: none } 30% { filter: brightness(3) saturate(0) } 60% { transform: translateX(-3px) } }
+@keyframes death-fade { to { opacity: 0; transform: translateY(8px) rotate(-12deg) scale(.8); filter: grayscale(1) } }
+@keyframes elite-glow { 0%,100% { filter: drop-shadow(0 0 4px gold) saturate(1.3) } 50% { filter: drop-shadow(0 0 10px gold) saturate(1.6) brightness(1.15) } }
+@keyframes boss-pulse { 0%,100% { filter: drop-shadow(0 0 6px #f33) } 50% { filter: drop-shadow(0 0 18px #f33) brightness(1.1); transform: scale(1.03) } }
+@keyframes pet-hop { 0%,100% { transform: translateY(0) } 40% { transform: translateY(-6px) } }
+@keyframes loot-shine { 0%,100% { filter: drop-shadow(0 0 2px #fff) } 50% { filter: drop-shadow(0 0 8px #ffd54a) brightness(1.3) } }
+.anim-idle { animation: idle-bob 1.6s ease-in-out infinite; }
+.anim-walk { animation: walk-bounce .45s linear infinite; }
+.anim-attack { animation: attack-lunge .35s ease-out 1; }
+.anim-hit { animation: hit-flash .25s linear 1; }
+.anim-death { animation: death-fade .7s ease-in forwards; }
+.anim-elite { animation: elite-glow 1.4s ease-in-out infinite; transform-origin: bottom center; scale: 1.2; }
+.anim-boss { animation: boss-pulse 2s ease-in-out infinite; }
+.anim-pet { animation: pet-hop .6s ease-in-out infinite; }
+.anim-loot { animation: loot-shine 1.2s ease-in-out infinite; }
+/* Sprite-sheet player: strips have N equal frames side by side.
+   <div class="fx" style="--frames:8; --w:96px; --h:96px; background-image:url(/src/assets/game/animations/effects/fx_fireball.png)"></div> */
+.fx { width: var(--w); height: var(--h); background-repeat: no-repeat; image-rendering: pixelated;
+      animation: fx-play .5s steps(var(--frames)) 1 forwards; }
+@keyframes fx-play { from { background-position: 0 0 } to { background-position: calc(var(--w) * var(--frames) * -1) 0 } }

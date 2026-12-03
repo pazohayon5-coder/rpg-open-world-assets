@@ -1,0 +1,335 @@
+﻿zone,zone_name_he,id,name_en,type,level,hp,armor_class,str,dex,con,xp,is_elite,is_boss,image,image_match
+1,השדה הירוק,bat,Bat,beast,1,1,12,2,15,8,10,False,False,assets/monsters/bat.png,exact
+1,השדה הירוק,frog,Frog,beast,1,1,11,1,13,8,0,False,False,assets/monsters/frog.png,exact
+1,השדה הירוק,hawk,Hawk,beast,1,1,13,5,16,8,10,False,False,assets/monsters/hawk.png,exact
+1,השדה הירוק,owl,Owl,beast,1,1,11,3,13,8,10,False,False,assets/monsters/owl.png,exact
+1,השדה הירוק,quipper,Quipper,beast,1,1,13,2,16,9,10,False,False,assets/monsters/quipper.png,exact
+1,השדה הירוק,rat,Rat,beast,1,1,10,2,11,9,10,False,False,assets/monsters/rat.png,exact
+1,השדה הירוק,raven,Raven,beast,1,1,12,2,14,8,10,False,False,assets/monsters/raven.png,exact
+1,השדה הירוק,scorpion,Scorpion,beast,1,1,11,2,11,8,10,False,False,assets/monsters/scorpion.png,exact
+1,השדה הירוק,sea-horse,Sea Horse,beast,1,1,11,1,12,8,0,False,False,assets/monsters/sea_horse.png,type_placeholder
+1,השדה הירוק,spider,Spider,beast,1,1,12,2,14,8,10,False,False,assets/monsters/spider.png,exact
+1,השדה הירוק,weasel,Weasel,beast,1,1,13,3,16,8,10,False,False,assets/monsters/weasel.png,type_placeholder
+1,השדה הירוק,cat,Cat,beast,1,2,12,3,15,10,10,False,False,assets/monsters/cat.png,exact
+1,השדה הירוק,crab,Crab,beast,1,2,11,2,11,10,10,False,False,assets/monsters/crab.png,exact
+1,השדה הירוק,lizard,Lizard,beast,1,2,10,2,11,10,10,False,False,assets/monsters/lizard.png,exact
+1,השדה הירוק,baboon,Baboon,beast,1,3,12,8,14,11,10,False,False,assets/monsters/baboon.png,type_placeholder
+1,השדה הירוק,badger,Badger,beast,1,3,10,4,11,12,10,False,False,assets/monsters/badger.png,type_placeholder
+1,השדה הירוק,eagle,Eagle,beast,1,3,12,6,15,10,10,False,False,assets/monsters/eagle.png,exact
+1,השדה הירוק,jackal,Jackal,beast,1,3,12,8,15,11,10,False,False,assets/monsters/jackal.png,exact
+1,השדה הירוק,octopus,Octopus,beast,1,3,12,4,15,11,10,False,False,assets/monsters/octopus.png,exact
+1,השדה הירוק,commoner,Commoner,humanoid,1,4,10,10,10,10,10,False,False,assets/monsters/commoner.png,exact
+1,השדה הירוק,deer,Deer,beast,1,4,13,11,16,11,10,False,False,assets/monsters/deer.png,type_placeholder
+1,השדה הירוק,giant-fire-beetle,Giant Fire Beetle,beast,1,4,13,8,10,12,10,False,False,assets/monsters/giant_fire_beetle.png,exact
+1,השדה הירוק,goat,Goat,beast,1,4,10,12,10,11,10,False,False,assets/monsters/goat.png,type_placeholder
+1,השדה הירוק,homunculus,Homunculus,construct,1,5,13,4,15,11,10,False,False,assets/monsters/homunculus.png,exact
+1,השדה הירוק,hyena,Hyena,beast,1,5,11,11,13,12,10,False,False,assets/monsters/hyena.png,exact
+1,השדה הירוק,vulture,Vulture,beast,1,5,10,7,10,13,10,False,False,assets/monsters/vulture.png,exact
+1,השדה הירוק,awakened-shrub,Awakened Shrub,plant,1,10,9,3,8,11,10,False,False,assets/monsters/awakened_shrub.png,type_placeholder
+1,השדה הירוק,lemure,Lemure,fiend,1,13,7,10,5,11,10,False,False,assets/monsters/lemure.png,exact
+1,השדה הירוק,shrieker,Shrieker,plant,1,13,5,1,1,10,10,False,False,assets/monsters/shrieker.png,type_placeholder
+1,השדה הירוק,poisonous-snake,Poisonous Snake,beast,3,2,13,2,16,11,25,False,False,assets/monsters/poisonous_snake.png,approx
+1,השדה הירוק,stirge,Stirge,beast,3,2,14,4,16,11,25,False,False,assets/monsters/stirge.png,exact
+1,השדה הירוק,flying-snake,Flying Snake,beast,3,5,14,4,18,11,25,False,False,assets/monsters/flying_snake.png,approx
+1,השדה הירוק,kobold,Kobold,humanoid,3,5,12,7,15,9,25,False,False,assets/monsters/kobold.png,exact
+1,השדה הירוק,mastiff,Mastiff,beast,3,5,12,13,14,12,25,False,False,assets/monsters/mastiff.png,exact
+1,השדה הירוק,blood-hawk,Blood Hawk,beast,3,7,12,6,14,10,25,False,False,assets/monsters/blood_hawk.png,exact
+1,השדה הירוק,giant-rat,Giant Rat,beast,3,7,12,7,15,11,25,False,False,assets/monsters/giant_rat.png,exact
+1,השדה הירוק,giant-rat-diseased,Giant Rat (Diseased),beast,3,7,12,7,15,11,25,False,False,assets/monsters/giant_rat_diseased.png,exact
+1,השדה הירוק,cultist,Cultist,humanoid,3,9,12,11,12,10,25,False,False,assets/monsters/cultist.png,exact
+1,השדה הירוק,giant-weasel,Giant Weasel,beast,3,9,13,11,16,10,25,False,False,assets/monsters/giant_weasel.png,type_placeholder
+1,השדה הירוק,noble,Noble,humanoid,3,9,15,11,12,11,25,False,False,assets/monsters/noble.png,exact
+1,השדה הירוק,bandit,Bandit,humanoid,3,11,12,11,12,12,25,False,False,assets/monsters/bandit.png,exact
+1,השדה הירוק,guard,Guard,humanoid,3,11,16,13,12,12,25,False,False,assets/monsters/guard.png,exact
+1,השדה הירוק,merfolk,Merfolk,humanoid,3,11,11,10,13,12,25,False,False,assets/monsters/merfolk.png,exact
+1,השדה הירוק,mule,Mule,beast,3,11,10,14,10,13,25,False,False,assets/monsters/mule.png,type_placeholder
+1,השדה הירוק,pony,Pony,beast,3,11,10,15,10,13,25,False,False,assets/monsters/pony.png,type_placeholder
+1,השדה הירוק,tribal-warrior,Tribal Warrior,humanoid,3,11,12,13,11,12,25,False,False,assets/monsters/tribal_warrior.png,exact
+1,השדה הירוק,giant-crab,Giant Crab,beast,3,13,15,13,15,11,25,False,False,assets/monsters/giant_crab.png,exact
+1,השדה הירוק,camel,Camel,beast,3,15,9,16,8,14,25,False,False,assets/monsters/camel.png,type_placeholder
+1,השדה הירוק,sprite,Sprite,fey,6,2,15,3,18,10,50,False,False,assets/monsters/sprite.png,type_placeholder
+1,השדה הירוק,giant-centipede,Giant Centipede,beast,6,4,13,5,14,12,50,False,False,assets/monsters/giant_centipede.png,exact
+1,השדה הירוק,goblin,Goblin,humanoid,6,7,15,8,14,10,50,False,False,assets/monsters/goblin.png,exact
+1,השדה הירוק,pseudodragon,Pseudodragon,dragon,6,7,13,6,15,13,50,False,False,assets/monsters/pseudodragon.png,exact
+1,השדה הירוק,acolyte,Acolyte,humanoid,6,9,10,10,10,10,50,False,False,assets/monsters/acolyte.png,exact
+1,השדה הירוק,boar,Boar,beast,6,11,11,13,11,12,50,False,False,assets/monsters/boar.png,exact
+1,השדה הירוק,giant-poisonous-snake,Giant Poisonous Snake,beast,6,11,14,10,18,13,50,False,False,assets/monsters/giant_poisonous_snake.png,approx
+1,השדה הירוק,giant-wolf-spider,Giant Wolf Spider,beast,6,11,13,12,16,13,50,False,False,assets/monsters/giant_wolf_spider.png,approx
+1,השדה הירוק,grimlock,Grimlock,humanoid,6,11,11,16,12,12,50,False,False,assets/monsters/grimlock.png,exact
+1,השדה הירוק,wolf,Wolf,beast,6,11,13,12,15,12,50,False,False,assets/monsters/wolf.png,exact
+1,השדה הירוק,constrictor-snake,Constrictor Snake,beast,6,13,12,15,14,12,50,False,False,assets/monsters/constrictor_snake.png,approx
+1,השדה הירוק,drow,Drow,humanoid,6,13,15,10,14,10,50,False,False,assets/monsters/drow.png,exact
+1,השדה הירוק,elk,Elk,beast,6,13,10,16,10,12,50,False,False,assets/monsters/elk.png,type_placeholder
+1,השדה הירוק,giant-badger,Giant Badger,beast,6,13,10,13,10,15,50,False,False,assets/monsters/giant_badger.png,type_placeholder
+1,השדה הירוק,panther,Panther,beast,6,13,12,14,15,10,50,False,False,assets/monsters/panther.png,exact
+1,השדה הירוק,riding-horse,Riding Horse,beast,6,13,10,16,10,12,25,False,False,assets/monsters/riding_horse.png,type_placeholder
+1,השדה הירוק,skeleton,Skeleton,undead,6,13,13,10,14,15,50,False,False,assets/monsters/skeleton.png,exact
+1,השדה הירוק,flying-sword,Flying Sword,construct,6,17,17,12,15,11,50,False,False,assets/monsters/flying_sword.png,exact
+1,השדה הירוק,dretch,Dretch,fiend,6,18,11,11,11,12,25,False,False,assets/monsters/dretch.png,exact
+1,השדה הירוק,giant-frog,Giant Frog,beast,6,18,11,12,13,11,50,False,False,assets/monsters/giant_frog.png,exact
+1,השדה הירוק,violet-fungus,Violet Fungus,plant,6,18,5,3,1,10,50,False,False,assets/monsters/violet_fungus.png,exact
+1,השדה הירוק,axe-beak,Axe Beak,beast,6,19,11,14,12,12,50,False,False,assets/monsters/axe_beak.png,type_placeholder
+1,השדה הירוק,draft-horse,Draft Horse,beast,6,19,10,18,10,12,50,False,False,assets/monsters/draft_horse.png,type_placeholder
+1,השדה הירוק,giant-lizard,Giant Lizard,beast,6,19,12,15,12,13,50,False,False,assets/monsters/giant_lizard.png,exact
+1,השדה הירוק,giant-owl,Giant Owl,beast,6,19,12,13,15,12,50,False,False,assets/monsters/giant_owl.png,approx
+1,השדה הירוק,steam-mephit,Steam Mephit,elemental,6,21,10,5,11,10,50,False,False,assets/monsters/steam_mephit.png,type_placeholder
+1,השדה הירוק,blink-dog,Blink Dog,fey,6,22,13,12,17,12,50,False,False,assets/monsters/blink_dog.png,type_placeholder
+1,השדה הירוק,giant-bat,Giant Bat,beast,6,22,13,15,16,11,50,False,False,assets/monsters/giant_bat.png,exact
+1,השדה הירוק,swarm-of-bats,Swarm of Bats,swarm of Tiny beasts,6,22,12,5,15,10,50,False,False,assets/monsters/swarm_of_bats.png,approx
+1,השדה הירוק,zombie,Zombie,undead,6,22,8,13,6,16,50,False,False,assets/monsters/zombie.png,type_placeholder
+1,השדה הירוק,swarm-of-rats,Swarm of Rats,swarm of Tiny beasts,6,24,10,9,11,9,50,False,False,assets/monsters/swarm_of_rats.png,approx
+1,השדה הירוק,swarm-of-ravens,Swarm of Ravens,swarm of Tiny beasts,6,24,12,6,14,8,50,False,False,assets/monsters/swarm_of_ravens.png,approx
+1,השדה הירוק,magmin,Magmin,elemental,10,9,14,7,15,12,100,True,False,assets/monsters/magmin.png,type_placeholder
+1,השדה הירוק,hobgoblin,Hobgoblin,humanoid,10,11,18,13,12,12,100,True,False,assets/monsters/hobgoblin.png,exact
+1,השדה הירוק,giant-wasp,Giant Wasp,beast,10,13,12,10,14,10,100,True,False,assets/monsters/giant_wasp.png,exact
+1,השדה הירוק,orc,Orc,humanoid,10,15,13,16,12,16,100,True,False,assets/monsters/orc.png,exact
+1,השדה הירוק,deep-gnome-svirfneblin,Deep Gnome (Svirfneblin),humanoid,10,16,15,15,14,14,50,True,False,assets/monsters/deep_gnome_svirfneblin.png,exact
+1,השדה הירוק,giant-sea-horse,Giant Sea Horse,beast,10,16,13,12,15,11,100,True,False,assets/monsters/giant_sea_horse.png,type_placeholder
+1,השדה הירוק,scout,Scout,humanoid,10,16,13,11,14,12,100,True,False,assets/monsters/scout.png,exact
+1,השדה הירוק,shadow,Shadow,undead,10,16,12,6,14,13,100,True,False,assets/monsters/shadow.png,exact
+1,השדה הירוק,dust-mephit,Dust Mephit,elemental,10,17,12,5,14,10,100,True,False,assets/monsters/dust_mephit.png,type_placeholder
+1,השדה הירוק,ape,Ape,beast,10,19,12,16,14,14,100,True,False,assets/monsters/ape.png,exact
+1,השדה הירוק,black-bear,Black Bear,beast,10,19,11,15,10,14,100,True,False,assets/monsters/black_bear.png,exact
+1,השדה הירוק,crocodile,Crocodile,beast,10,19,12,15,10,13,100,True,False,assets/monsters/crocodile.png,exact
+1,השדה הירוק,giant-goat,Giant Goat,beast,10,19,11,17,11,12,100,True,False,assets/monsters/giant_goat.png,type_placeholder
+1,השדה הירוק,warhorse,Warhorse,beast,10,19,11,18,12,13,100,True,False,assets/monsters/warhorse.png,type_placeholder
+1,השדה הירוק,ice-mephit,Ice Mephit,elemental,10,21,11,7,13,10,100,True,False,assets/monsters/ice_mephit.png,type_placeholder
+1,השדה הירוק,darkmantle,Darkmantle,monstrosity,10,22,11,16,12,13,100,True,False,assets/monsters/darkmantle.png,type_placeholder
+1,השדה הירוק,gnoll,Gnoll,humanoid,10,22,15,14,12,11,100,True,False,assets/monsters/gnoll.png,exact
+1,השדה הירוק,gray-ooze,Gray Ooze,ooze,10,22,8,12,6,16,100,True,False,assets/monsters/gray_ooze.png,approx
+1,השדה הירוק,lizardfolk,Lizardfolk,humanoid,10,22,13,15,10,13,100,True,False,assets/monsters/lizardfolk.png,exact
+1,השדה הירוק,magma-mephit,Magma Mephit,elemental,10,22,11,8,12,12,100,True,False,assets/monsters/magma_mephit.png,type_placeholder
+1,השדה הירוק,reef-shark,Reef Shark,beast,10,22,12,14,13,13,100,True,False,assets/monsters/reef_shark.png,approx
+1,השדה הירוק,sahuagin,Sahuagin,humanoid,10,22,12,13,11,12,100,True,False,assets/monsters/sahuagin.png,exact
+1,השדה הירוק,swarm-of-beetles,Swarm of Beetles,swarm of Tiny beasts,10,22,12,3,13,10,100,False,False,assets/monsters/swarm_of_beetles.png,type_placeholder
+1,השדה הירוק,swarm-of-centipedes,Swarm of Centipedes,swarm of Tiny beasts,10,22,12,3,13,10,100,False,False,assets/monsters/swarm_of_centipedes.png,type_placeholder
+1,השדה הירוק,swarm-of-insects,Swarm of Insects,swarm of Tiny beasts,10,22,12,3,13,10,100,False,False,assets/monsters/swarm_of_insects.png,type_placeholder
+1,השדה הירוק,swarm-of-spiders,Swarm of Spiders,swarm of Tiny beasts,10,22,12,3,13,10,100,False,False,assets/monsters/swarm_of_spiders.png,approx
+1,השדה הירוק,swarm-of-wasps,Swarm of Wasps,swarm of Tiny beasts,10,22,12,3,13,10,100,False,False,assets/monsters/swarm_of_wasps.png,type_placeholder
+1,השדה הירוק,warhorse-skeleton,Warhorse Skeleton,undead,10,22,13,18,12,15,100,False,False,assets/monsters/warhorse_skeleton.png,approx
+1,השדה הירוק,worg,Worg,monstrosity,10,26,13,16,13,13,100,False,True,assets/monsters/worg.png,exact
+1,השדה הירוק,cockatrice,Cockatrice,monstrosity,10,27,11,6,12,12,100,False,False,assets/monsters/cockatrice.png,type_placeholder
+1,השדה הירוק,rust-monster,Rust Monster,monstrosity,10,27,14,13,12,13,100,False,False,assets/monsters/rust_monster.png,exact
+1,השדה הירוק,satyr,Satyr,fey,10,31,14,12,16,11,100,False,False,assets/monsters/satyr.png,exact
+1,השדה הירוק,thug,Thug,humanoid,10,32,11,15,11,14,100,False,False,assets/monsters/thug.png,exact
+2,היער האפל,quasit,Quasit,fiend,11,7,13,5,17,10,200,False,False,assets/monsters/quasit.png,exact
+2,היער האפל,imp,Imp,fiend,11,10,13,6,17,13,200,False,False,assets/monsters/imp.png,exact
+2,היער האפל,brass-dragon-wyrmling,Brass Dragon Wyrmling,dragon,11,16,16,15,10,13,100,False,False,assets/monsters/brass_dragon_wyrmling.png,exact
+2,היער האפל,hippogriff,Hippogriff,monstrosity,11,19,11,17,13,13,200,False,False,assets/monsters/hippogriff.png,exact
+2,היער האפל,copper-dragon-wyrmling,Copper Dragon Wyrmling,dragon,11,22,16,15,12,13,200,False,False,assets/monsters/copper_dragon_wyrmling.png,exact
+2,היער האפל,dryad,Dryad,fey,11,22,11,10,12,11,200,False,False,assets/monsters/dryad.png,exact
+2,היער האפל,ghoul,Ghoul,undead,11,22,12,13,15,10,200,False,False,assets/monsters/ghoul.png,exact
+2,היער האפל,giant-vulture,Giant Vulture,beast,11,22,10,15,10,15,200,False,False,assets/monsters/giant_vulture.png,approx
+2,היער האפל,specter,Specter,undead,11,22,12,1,14,11,200,False,False,assets/monsters/specter.png,exact
+2,היער האפל,duergar,Duergar,humanoid,11,26,16,14,11,14,200,False,False,assets/monsters/duergar.png,exact
+2,היער האפל,giant-eagle,Giant Eagle,beast,11,26,13,16,17,13,200,False,False,assets/monsters/giant_eagle.png,approx
+2,היער האפל,giant-spider,Giant Spider,beast,11,26,14,14,16,12,200,False,False,assets/monsters/giant_spider.png,exact
+2,היער האפל,lion,Lion,beast,11,26,12,17,15,13,200,False,False,assets/monsters/lion.png,exact
+2,היער האפל,bugbear,Bugbear,humanoid,11,27,16,15,14,13,200,False,False,assets/monsters/bugbear.png,exact
+2,היער האפל,spy,Spy,humanoid,11,27,12,10,15,10,200,False,False,assets/monsters/spy.png,exact
+2,היער האפל,swarm-of-quippers,Swarm of Quippers,swarm of Tiny beasts,11,28,13,13,16,9,200,False,False,assets/monsters/swarm_of_quippers.png,type_placeholder
+2,היער האפל,animated-armor,Animated Armor,construct,11,33,18,14,11,13,200,False,False,assets/monsters/animated_armor.png,exact
+2,היער האפל,brown-bear,Brown Bear,beast,11,34,11,19,10,16,200,False,False,assets/monsters/brown_bear.png,approx
+2,היער האפל,dire-wolf,Dire Wolf,beast,11,37,14,17,15,15,200,False,False,assets/monsters/dire_wolf.png,exact
+2,היער האפל,tiger,Tiger,beast,11,37,12,17,15,14,200,False,False,assets/monsters/tiger.png,exact
+2,היער האפל,harpy,Harpy,monstrosity,11,38,11,12,13,12,200,False,False,assets/monsters/harpy.png,exact
+2,היער האפל,death-dog,Death Dog,monstrosity,11,39,12,15,14,14,200,False,False,assets/monsters/death_dog.png,exact
+2,היער האפל,giant-toad,Giant Toad,beast,11,39,11,15,13,13,200,False,False,assets/monsters/giant_toad.png,exact
+2,היער האפל,giant-hyena,Giant Hyena,beast,11,45,12,16,14,14,200,False,False,assets/monsters/giant_hyena.png,exact
+2,היער האפל,giant-octopus,Giant Octopus,beast,11,52,11,17,13,13,200,False,False,assets/monsters/giant_octopus.png,approx
+2,היער האפל,cult-fanatic,Cult Fanatic,humanoid,20,22,13,11,14,12,450,True,False,assets/monsters/cult_fanatic.png,exact
+2,היער האפל,will-o-wisp,Will-o'-Wisp,undead,20,22,19,1,28,10,450,True,False,assets/monsters/will_o_wisp.png,type_placeholder
+2,היער האפל,druid,Druid,humanoid,20,27,11,10,12,13,450,True,False,assets/monsters/druid.png,exact
+2,היער האפל,grick,Grick,monstrosity,20,27,14,14,14,11,450,True,False,assets/monsters/grick.png,type_placeholder
+2,היער האפל,priest,Priest,humanoid,20,27,13,10,10,12,450,True,False,assets/monsters/priest.png,exact
+2,היער האפל,bronze-dragon-wyrmling,Bronze Dragon Wyrmling,dragon,20,32,17,17,10,15,450,True,False,assets/monsters/bronze_dragon_wyrmling.png,exact
+2,היער האפל,white-dragon-wyrmling,White Dragon Wyrmling,dragon,20,32,16,14,10,14,450,True,False,assets/monsters/white_dragon_wyrmling.png,exact
+2,היער האפל,black-dragon-wyrmling,Black Dragon Wyrmling,dragon,20,33,17,15,14,13,450,True,False,assets/monsters/black_dragon_wyrmling.png,exact
+2,היער האפל,rug-of-smothering,Rug of Smothering,construct,20,33,12,17,14,10,450,True,False,assets/monsters/rug_of_smothering.png,type_placeholder
+2,היער האפל,wererat-human,"Wererat, Human Form",humanoid,20,33,12,10,15,12,450,True,False,assets/monsters/wererat_human.png,type_placeholder
+2,היער האפל,wererat-hybrid,"Wererat, Hybrid Form",humanoid,20,33,12,10,15,12,450,True,False,assets/monsters/wererat_hybrid.png,type_placeholder
+2,היער האפל,wererat-rat,"Wererat, Rat Form",humanoid,20,33,12,10,15,12,450,True,False,assets/monsters/wererat_rat.png,exact
+2,היער האפל,ghast,Ghast,undead,20,36,13,16,17,10,450,True,False,assets/monsters/ghast.png,type_placeholder
+2,היער האפל,swarm-of-poisonous-snakes,Swarm of Poisonous Snakes,swarm of Tiny beasts,20,36,14,8,18,11,450,False,False,assets/monsters/swarm_of_poisonous_snakes.png,approx
+2,היער האפל,green-dragon-wyrmling,Green Dragon Wyrmling,dragon,20,38,17,15,12,13,450,False,False,assets/monsters/green_dragon_wyrmling.png,exact
+2,היער האפל,ankheg,Ankheg,monstrosity,20,39,14,17,11,13,450,False,False,assets/monsters/ankheg.png,type_placeholder
+2,היער האפל,azer,Azer,elemental,20,39,15,17,12,15,450,False,False,assets/monsters/azer.png,type_placeholder
+2,היער האפל,giant-boar,Giant Boar,beast,20,42,12,17,10,16,450,False,False,assets/monsters/giant_boar.png,exact
+2,היער האפל,giant-elk,Giant Elk,beast,20,42,14,19,16,14,450,False,False,assets/monsters/giant_elk.png,type_placeholder
+2,היער האפל,polar-bear,Polar Bear,beast,20,42,12,20,10,16,450,False,False,assets/monsters/polar_bear.png,exact
+2,היער האפל,ettercap,Ettercap,monstrosity,20,44,13,14,15,13,450,False,False,assets/monsters/ettercap.png,type_placeholder
+2,היער האפל,centaur,Centaur,monstrosity,20,45,12,18,14,14,450,False,False,assets/monsters/centaur.png,exact
+2,היער האפל,hunter-shark,Hunter Shark,beast,20,45,12,18,13,15,450,False,False,assets/monsters/hunter_shark.png,approx
+2,היער האפל,merrow,Merrow,monstrosity,20,45,13,18,10,15,450,False,False,assets/monsters/merrow.png,type_placeholder
+2,היער האפל,ochre-jelly,Ochre Jelly,ooze,20,45,8,15,6,14,450,False,False,assets/monsters/ochre_jelly.png,approx
+2,היער האפל,rhinoceros,Rhinoceros,beast,20,45,11,21,8,15,450,False,False,assets/monsters/rhinoceros.png,type_placeholder
+2,היער האפל,silver-dragon-wyrmling,Silver Dragon Wyrmling,dragon,20,45,17,19,10,17,450,False,False,assets/monsters/silver_dragon_wyrmling.png,exact
+2,היער האפל,gargoyle,Gargoyle,elemental,20,52,15,15,11,16,450,False,False,assets/monsters/gargoyle.png,exact
+2,היער האפל,saber-toothed-tiger,Saber-Toothed Tiger,beast,20,52,12,18,14,15,450,False,False,assets/monsters/saber_toothed_tiger.png,approx
+2,היער האפל,sea-hag,Sea Hag,fey,20,52,14,16,13,16,450,False,False,assets/monsters/sea_hag.png,type_placeholder
+2,היער האפל,mimic,Mimic,monstrosity,20,58,12,17,12,15,450,False,False,assets/monsters/mimic.png,type_placeholder
+2,היער האפל,awakened-tree,Awakened Tree,plant,20,59,13,19,6,15,450,False,False,assets/monsters/awakened_tree.png,type_placeholder
+2,היער האפל,griffon,Griffon,monstrosity,20,59,12,18,15,16,450,False,False,assets/monsters/griffon.png,exact
+2,היער האפל,ogre,Ogre,giant,20,59,11,19,8,16,450,False,True,assets/monsters/ogre.png,exact
+2,היער האפל,pegasus,Pegasus,celestial,20,59,12,18,15,16,450,False,False,assets/monsters/pegasus.png,type_placeholder
+2,היער האפל,giant-constrictor-snake,Giant Constrictor Snake,beast,20,60,12,19,14,12,450,False,False,assets/monsters/giant_constrictor_snake.png,approx
+2,היער האפל,bandit-captain,Bandit Captain,humanoid,20,65,15,15,16,14,450,False,False,assets/monsters/bandit_captain.png,exact
+2,היער האפל,berserker,Berserker,humanoid,20,67,13,16,12,17,450,False,False,assets/monsters/berserker.png,exact
+2,היער האפל,gibbering-mouther,Gibbering Mouther,aberration,20,67,9,10,8,16,450,False,False,assets/monsters/gibbering_mouther.png,type_placeholder
+2,היער האפל,minotaur-skeleton,Minotaur Skeleton,undead,20,67,12,18,11,15,450,False,False,assets/monsters/minotaur_skeleton.png,approx
+2,היער האפל,plesiosaurus,Plesiosaurus,beast,20,68,13,18,15,16,450,False,False,assets/monsters/plesiosaurus.png,type_placeholder
+2,היער האפל,gelatinous-cube,Gelatinous Cube,ooze,20,84,6,14,3,20,450,False,False,assets/monsters/gelatinous_cube.png,type_placeholder
+2,היער האפל,ogre-zombie,Ogre Zombie,undead,20,85,8,19,6,18,450,False,False,assets/monsters/ogre_zombie.png,type_placeholder
+3,ביצות הרעל,phase-spider,Phase Spider,monstrosity,21,32,13,15,15,12,700,False,False,assets/monsters/phase_spider.png,approx
+3,ביצות הרעל,hell-hound,Hell Hound,fiend,21,45,15,17,12,14,700,False,False,assets/monsters/hell_hound.png,exact
+3,ביצות הרעל,wight,Wight,undead,21,45,14,15,14,16,700,False,False,assets/monsters/wight.png,exact
+3,ביצות הרעל,basilisk,Basilisk,monstrosity,21,52,12,16,8,15,700,False,False,assets/monsters/basilisk.png,exact
+3,ביצות הרעל,bearded-devil,Bearded Devil,fiend,21,52,13,16,15,15,700,False,False,assets/monsters/bearded_devil.png,type_placeholder
+3,ביצות הרעל,blue-dragon-wyrmling,Blue Dragon Wyrmling,dragon,21,52,17,17,10,15,700,False,False,assets/monsters/blue_dragon_wyrmling.png,exact
+3,ביצות הרעל,doppelganger,Doppelganger,monstrosity,21,52,14,11,18,14,700,False,False,assets/monsters/doppelganger.png,type_placeholder
+3,ביצות הרעל,giant-scorpion,Giant Scorpion,beast,21,52,15,15,13,15,700,False,False,assets/monsters/giant_scorpion.png,exact
+3,ביצות הרעל,knight,Knight,humanoid,21,52,18,16,11,14,700,False,False,assets/monsters/knight.png,exact
+3,ביצות הרעל,mummy,Mummy,undead,21,58,11,16,8,15,700,False,False,assets/monsters/mummy.png,exact
+3,ביצות הרעל,veteran,Veteran,humanoid,21,58,17,16,13,14,700,False,False,assets/monsters/veteran.png,exact
+3,ביצות הרעל,werewolf-human,"Werewolf, Human Form",humanoid,21,58,11,15,13,14,700,False,False,assets/monsters/werewolf_human.png,type_placeholder
+3,ביצות הרעל,werewolf-hybrid,"Werewolf, Hybrid Form",humanoid,21,58,12,15,13,14,700,False,False,assets/monsters/werewolf_hybrid.png,type_placeholder
+3,ביצות הרעל,werewolf-wolf,"Werewolf, Wolf Form",humanoid,21,58,12,15,13,14,700,False,False,assets/monsters/werewolf_wolf.png,exact
+3,ביצות הרעל,owlbear,Owlbear,monstrosity,21,59,13,20,12,17,700,False,False,assets/monsters/owlbear.png,type_placeholder
+3,ביצות הרעל,gold-dragon-wyrmling,Gold Dragon Wyrmling,dragon,21,60,17,19,14,17,700,False,False,assets/monsters/gold_dragon_wyrmling.png,exact
+3,ביצות הרעל,manticore,Manticore,monstrosity,30,68,14,17,16,17,700,False,True,assets/monsters/manticore.png,exact
+3,ביצות הרעל,nightmare,Nightmare,fiend,21,68,13,18,15,16,700,False,False,assets/monsters/nightmare.png,type_placeholder
+3,ביצות הרעל,winter-wolf,Winter Wolf,monstrosity,21,75,13,18,13,14,700,False,False,assets/monsters/winter_wolf.png,approx
+3,ביצות הרעל,minotaur,Minotaur,monstrosity,21,76,14,18,11,16,700,False,False,assets/monsters/minotaur.png,exact
+3,ביצות הרעל,green-hag,Green Hag,fey,21,82,17,18,12,16,700,False,False,assets/monsters/green_hag.png,type_placeholder
+3,ביצות הרעל,killer-whale,Killer Whale,beast,21,90,12,19,10,13,700,False,False,assets/monsters/killer_whale.png,type_placeholder
+3,ביצות הרעל,ghost,Ghost,undead,30,45,11,7,13,10,1100,True,False,assets/monsters/ghost.png,exact
+3,ביצות הרעל,succubus-incubus,Succubus/Incubus,fiend,30,66,15,8,17,13,1100,True,False,assets/monsters/succubus_incubus.png,type_placeholder
+3,ביצות הרעל,red-dragon-wyrmling,Red Dragon Wyrmling,dragon,30,75,17,19,10,17,1100,True,False,assets/monsters/red_dragon_wyrmling.png,exact
+3,ביצות הרעל,elephant,Elephant,beast,30,76,12,22,9,17,1100,True,False,assets/monsters/elephant.png,exact
+3,ביצות הרעל,wereboar-boar,"Wereboar, Boar Form",humanoid,30,78,11,17,10,15,1100,True,False,assets/monsters/wereboar_boar.png,exact
+3,ביצות הרעל,wereboar-human,"Wereboar, Human Form",humanoid,30,78,10,17,10,15,1100,True,False,assets/monsters/wereboar_human.png,type_placeholder
+3,ביצות הרעל,wereboar-hybrid,"Wereboar, Hybrid Form",humanoid,30,78,11,17,10,15,1100,True,False,assets/monsters/wereboar_hybrid.png,type_placeholder
+3,ביצות הרעל,black-pudding,Black Pudding,ooze,30,85,7,16,5,16,1100,False,False,assets/monsters/black_pudding.png,type_placeholder
+3,ביצות הרעל,ettin,Ettin,giant,30,85,12,21,8,17,1100,False,False,assets/monsters/ettin.png,exact
+3,ביצות הרעל,chuul,Chuul,aberration,30,93,16,19,10,16,1100,False,False,assets/monsters/chuul.png,type_placeholder
+3,ביצות הרעל,couatl,Couatl,celestial,30,97,19,16,20,17,1100,False,False,assets/monsters/couatl.png,type_placeholder
+3,ביצות הרעל,lamia,Lamia,monstrosity,30,97,13,16,13,15,1100,False,False,assets/monsters/lamia.png,exact
+3,ביצות הרעל,weretiger-human,"Weretiger, Human Form",humanoid,30,120,12,17,15,16,1100,False,False,assets/monsters/weretiger_human.png,type_placeholder
+3,ביצות הרעל,weretiger-hybrid,"Weretiger, Hybrid Form",humanoid,30,120,12,17,15,16,1100,False,False,assets/monsters/weretiger_hybrid.png,type_placeholder
+3,ביצות הרעל,weretiger-tiger,"Weretiger, Tiger Form",humanoid,30,120,12,17,15,16,1100,False,False,assets/monsters/weretiger_tiger.png,exact
+4,מערות ההרים,half-red-dragon-veteran,Half-Red Dragon Veteran,humanoid,31,65,18,16,13,14,1800,False,False,assets/monsters/half_red_dragon_veteran.png,exact
+4,מערות ההרים,unicorn,Unicorn,celestial,31,67,12,18,14,15,1800,False,False,assets/monsters/unicorn.png,type_placeholder
+4,מערות ההרים,wraith,Wraith,undead,31,67,13,6,16,16,1800,False,False,assets/monsters/wraith.png,exact
+4,מערות ההרים,xorn,Xorn,elemental,31,73,19,17,10,22,1800,False,False,assets/monsters/xorn.png,type_placeholder
+4,מערות ההרים,vampire-spawn,Vampire Spawn,undead,31,82,15,16,16,16,1800,False,False,assets/monsters/vampire_spawn.png,type_placeholder
+4,מערות ההרים,troll,Troll,giant,31,84,15,18,13,20,1800,False,False,assets/monsters/troll.png,exact
+4,מערות ההרים,giant-crocodile,Giant Crocodile,beast,31,85,14,21,9,17,1800,False,False,assets/monsters/giant_crocodile.png,approx
+4,מערות ההרים,air-elemental,Air Elemental,elemental,31,90,15,14,20,14,1800,False,False,assets/monsters/air_elemental.png,exact
+4,מערות ההרים,salamander,Salamander,elemental,31,90,15,18,14,15,1800,False,False,assets/monsters/salamander.png,exact
+4,מערות ההרים,flesh-golem,Flesh Golem,construct,31,93,9,19,9,18,1800,False,False,assets/monsters/flesh_golem.png,exact
+4,מערות ההרים,roper,Roper,monstrosity,31,93,20,18,8,17,1800,False,False,assets/monsters/roper.png,type_placeholder
+4,מערות ההרים,bulette,Bulette,monstrosity,31,94,17,19,11,21,1800,False,False,assets/monsters/bulette.png,type_placeholder
+4,מערות ההרים,triceratops,Triceratops,beast,31,95,13,22,9,17,1800,False,False,assets/monsters/triceratops.png,type_placeholder
+4,מערות ההרים,fire-elemental,Fire Elemental,elemental,31,102,13,10,17,16,1800,False,False,assets/monsters/fire_elemental.png,exact
+4,מערות ההרים,hill-giant,Hill Giant,giant,31,105,13,21,8,19,1800,False,False,assets/monsters/hill_giant.png,exact
+4,מערות ההרים,barbed-devil,Barbed Devil,fiend,31,110,15,16,17,18,1800,False,False,assets/monsters/barbed_devil.png,type_placeholder
+4,מערות ההרים,gladiator,Gladiator,humanoid,31,112,16,18,15,16,1800,False,False,assets/monsters/gladiator.png,exact
+4,מערות ההרים,night-hag,Night Hag,fiend,31,112,17,18,15,16,1800,False,False,assets/monsters/night_hag.png,type_placeholder
+4,מערות ההרים,gorgon,Gorgon,monstrosity,31,114,19,20,11,18,1800,False,False,assets/monsters/gorgon.png,type_placeholder
+4,מערות ההרים,otyugh,Otyugh,aberration,31,114,14,16,11,19,1800,False,False,assets/monsters/otyugh.png,type_placeholder
+4,מערות ההרים,water-elemental,Water Elemental,elemental,31,114,14,18,14,18,1800,False,False,assets/monsters/water_elemental.png,exact
+4,מערות ההרים,earth-elemental,Earth Elemental,elemental,31,126,17,20,8,20,1800,False,False,assets/monsters/earth_elemental.png,exact
+4,מערות ההרים,giant-shark,Giant Shark,beast,31,126,13,23,11,21,1800,False,False,assets/monsters/giant_shark.png,approx
+4,מערות ההרים,werebear-bear,"Werebear, Bear Form",humanoid,31,135,11,19,10,17,1800,False,False,assets/monsters/werebear_bear.png,exact
+4,מערות ההרים,werebear-human,"Werebear, Human Form",humanoid,31,135,10,19,10,17,1800,False,False,assets/monsters/werebear_human.png,type_placeholder
+4,מערות ההרים,werebear-hybrid,"Werebear, Hybrid Form",humanoid,31,135,11,19,10,17,1800,False,False,assets/monsters/werebear_hybrid.png,type_placeholder
+4,מערות ההרים,shambling-mound,Shambling Mound,plant,31,136,15,18,8,16,1800,False,False,assets/monsters/shambling_mound.png,type_placeholder
+4,מערות ההרים,mage,Mage,humanoid,40,40,12,9,14,11,2300,True,False,assets/monsters/mage.png,exact
+4,מערות ההרים,invisible-stalker,Invisible Stalker,elemental,40,104,14,16,19,14,2300,True,False,assets/monsters/invisible_stalker.png,type_placeholder
+4,מערות ההרים,vrock,Vrock,fiend,40,104,15,17,15,18,2300,True,False,assets/monsters/vrock.png,type_placeholder
+4,מערות ההרים,wyvern,Wyvern,dragon,40,110,13,19,10,16,2300,True,False,assets/monsters/wyvern.png,exact
+4,מערות ההרים,young-brass-dragon,Young Brass Dragon,dragon,40,110,17,19,10,17,2300,True,False,assets/monsters/young_brass_dragon.png,exact
+4,מערות ההרים,chimera,Chimera,monstrosity,40,114,14,19,11,19,2300,True,False,assets/monsters/chimera.png,type_placeholder
+4,מערות ההרים,drider,Drider,monstrosity,40,123,19,16,16,18,2300,True,False,assets/monsters/drider.png,type_placeholder
+4,מערות ההרים,mammoth,Mammoth,beast,40,126,13,24,9,21,2300,False,False,assets/monsters/mammoth.png,type_placeholder
+4,מערות ההרים,medusa,Medusa,monstrosity,40,127,15,10,15,16,2300,False,False,assets/monsters/medusa.png,type_placeholder
+4,מערות ההרים,young-white-dragon,Young White Dragon,dragon,40,133,17,18,10,18,2300,False,True,assets/monsters/young_white_dragon.png,exact
+5,המדבר הבוער,oni,Oni,giant,41,110,16,19,11,16,2900,False,False,assets/monsters/oni.png,exact
+5,המדבר הבוער,young-copper-dragon,Young Copper Dragon,dragon,41,119,17,19,12,17,2900,False,False,assets/monsters/young_copper_dragon.png,exact
+5,המדבר הבוער,stone-giant,Stone Giant,giant,41,126,17,23,15,20,2900,False,False,assets/monsters/stone_giant.png,exact
+5,המדבר הבוער,young-black-dragon,Young Black Dragon,dragon,41,127,18,19,14,17,2900,False,False,assets/monsters/young_black_dragon.png,exact
+5,המדבר הבוער,shield-guardian,Shield Guardian,construct,41,142,17,18,8,18,2900,False,False,assets/monsters/shield_guardian.png,type_placeholder
+5,המדבר הבוער,giant-ape,Giant Ape,beast,41,157,12,23,14,18,2900,False,False,assets/monsters/giant_ape.png,approx
+5,המדבר הבוער,spirit-naga,Spirit Naga,monstrosity,50,75,15,18,17,14,3900,True,False,assets/monsters/spirit_naga.png,approx
+5,המדבר הבוער,assassin,Assassin,humanoid,50,78,15,11,16,14,3900,True,False,assets/monsters/assassin.png,exact
+5,המדבר הבוער,cloaker,Cloaker,aberration,50,78,14,17,15,12,3900,True,False,assets/monsters/cloaker.png,type_placeholder
+5,המדבר הבוער,chain-devil,Chain Devil,fiend,50,85,16,18,15,18,3900,False,False,assets/monsters/chain_devil.png,type_placeholder
+5,המדבר הבוער,hezrou,Hezrou,fiend,50,136,16,19,17,20,3900,False,False,assets/monsters/hezrou.png,type_placeholder
+5,המדבר הבוער,tyrannosaurus-rex,Tyrannosaurus Rex,beast,50,136,13,25,10,19,3900,False,False,assets/monsters/tyrannosaurus_rex.png,type_placeholder
+5,המדבר הבוער,young-green-dragon,Young Green Dragon,dragon,50,136,18,19,12,17,3900,False,False,assets/monsters/young_green_dragon.png,exact
+5,המדבר הבוער,frost-giant,Frost Giant,giant,50,138,15,23,9,21,3900,False,False,assets/monsters/frost_giant.png,exact
+5,המדבר הבוער,young-bronze-dragon,Young Bronze Dragon,dragon,50,142,18,21,10,19,3900,False,False,assets/monsters/young_bronze_dragon.png,exact
+5,המדבר הבוער,hydra,Hydra,monstrosity,50,172,15,20,12,20,3900,False,True,assets/monsters/hydra.png,exact
+6,הטונדרה הקפואה,clay-golem,Clay Golem,construct,51,133,14,20,9,18,5000,False,False,assets/monsters/clay_golem.png,exact
+6,הטונדרה הקפואה,treant,Treant,plant,51,138,16,23,8,21,5000,False,False,assets/monsters/treant.png,exact
+6,הטונדרה הקפואה,bone-devil,Bone Devil,fiend,51,142,19,18,16,18,5000,False,False,assets/monsters/bone_devil.png,type_placeholder
+6,הטונדרה הקפואה,young-blue-dragon,Young Blue Dragon,dragon,51,152,18,21,10,19,5000,False,False,assets/monsters/young_blue_dragon.png,exact
+6,הטונדרה הקפואה,glabrezu,Glabrezu,fiend,51,157,17,20,15,21,5000,False,False,assets/monsters/glabrezu.png,type_placeholder
+6,הטונדרה הקפואה,fire-giant,Fire Giant,giant,51,162,18,25,9,23,5000,False,False,assets/monsters/fire_giant.png,exact
+6,הטונדרה הקפואה,young-silver-dragon,Young Silver Dragon,dragon,51,168,18,23,10,21,5000,False,False,assets/monsters/young_silver_dragon.png,exact
+6,הטונדרה הקפואה,cloud-giant,Cloud Giant,giant,51,200,14,27,10,22,5000,False,False,assets/monsters/cloud_giant.png,exact
+6,הטונדרה הקפואה,guardian-naga,Guardian Naga,monstrosity,60,127,18,19,18,16,5900,True,False,assets/monsters/guardian_naga.png,exact
+6,הטונדרה הקפואה,aboleth,Aboleth,aberration,60,135,17,21,9,15,5900,True,False,assets/monsters/aboleth.png,type_placeholder
+6,הטונדרה הקפואה,deva,Deva,celestial,60,136,17,18,18,18,5900,False,False,assets/monsters/deva.png,type_placeholder
+6,הטונדרה הקפואה,stone-golem,Stone Golem,construct,60,178,17,22,9,20,5900,False,True,assets/monsters/stone_golem.png,exact
+6,הטונדרה הקפואה,young-gold-dragon,Young Gold Dragon,dragon,60,178,18,23,14,21,5900,False,False,assets/monsters/young_gold_dragon.png,exact
+6,הטונדרה הקפואה,young-red-dragon,Young Red Dragon,dragon,60,178,18,23,10,21,5900,False,False,assets/monsters/young_red_dragon.png,exact
+7,עיר המתים,gynosphinx,Gynosphinx,monstrosity,61,136,17,18,15,16,7200,False,False,assets/monsters/gynosphinx.png,type_placeholder
+7,עיר המתים,djinni,Djinni,elemental,61,161,17,21,15,22,7200,False,False,assets/monsters/djinni.png,type_placeholder
+7,עיר המתים,behir,Behir,monstrosity,61,168,17,23,16,18,7200,False,False,assets/monsters/behir.png,type_placeholder
+7,עיר המתים,horned-devil,Horned Devil,fiend,61,178,18,22,17,21,7200,False,False,assets/monsters/horned_devil.png,type_placeholder
+7,עיר המתים,remorhaz,Remorhaz,monstrosity,61,195,17,24,13,21,7200,False,False,assets/monsters/remorhaz.png,type_placeholder
+7,עיר המתים,efreeti,Efreeti,elemental,61,200,17,22,12,24,7200,False,False,assets/monsters/efreeti.png,type_placeholder
+7,עיר המתים,roc,Roc,monstrosity,61,248,15,28,10,20,7200,False,False,assets/monsters/roc.png,type_placeholder
+7,עיר המתים,archmage,Archmage,humanoid,66,99,12,10,14,12,8400,False,False,assets/monsters/archmage.png,exact
+7,עיר המתים,erinyes,Erinyes,fiend,66,153,18,18,16,18,8400,False,False,assets/monsters/erinyes.png,type_placeholder
+7,עיר המתים,rakshasa,Rakshasa,fiend,70,110,16,14,17,18,10000,True,False,assets/monsters/rakshasa.png,exact
+7,עיר המתים,vampire-bat,"Vampire, Bat Form",undead,70,144,16,18,18,18,10000,True,False,assets/monsters/vampire_bat.png,exact
+7,עיר המתים,vampire-mist,"Vampire, Mist Form",undead,70,144,16,18,18,18,10000,True,False,assets/monsters/vampire_mist.png,type_placeholder
+7,עיר המתים,vampire-vampire,"Vampire, Vampire Form",undead,70,144,16,18,18,18,10000,False,False,assets/monsters/vampire_vampire.png,exact
+7,עיר המתים,adult-brass-dragon,Adult Brass Dragon,dragon,70,172,18,23,10,21,10000,False,False,assets/monsters/adult_brass_dragon.png,exact
+7,עיר המתים,nalfeshnee,Nalfeshnee,fiend,70,184,18,21,10,22,10000,False,False,assets/monsters/nalfeshnee.png,type_placeholder
+7,עיר המתים,adult-white-dragon,Adult White Dragon,dragon,70,200,18,22,10,22,10000,False,False,assets/monsters/adult_white_dragon.png,exact
+7,עיר המתים,storm-giant,Storm Giant,giant,70,230,16,29,14,20,10000,False,True,assets/monsters/storm_giant.png,exact
+8,הרי הגעש,ice-devil,Ice Devil,fiend,71,180,18,21,14,18,11500,False,False,assets/monsters/ice_devil.png,exact
+8,הרי הגעש,adult-copper-dragon,Adult Copper Dragon,dragon,71,184,18,23,12,21,11500,False,False,assets/monsters/adult_copper_dragon.png,exact
+8,הרי הגעש,adult-black-dragon,Adult Black Dragon,dragon,71,195,19,23,14,21,11500,False,False,assets/monsters/adult_black_dragon.png,exact
+8,הרי הגעש,mummy-lord,Mummy Lord,undead,76,97,17,18,10,17,13000,False,False,assets/monsters/mummy_lord.png,type_placeholder
+8,הרי הגעש,adult-green-dragon,Adult Green Dragon,dragon,76,207,19,23,12,21,13000,False,False,assets/monsters/adult_green_dragon.png,exact
+8,הרי הגעש,adult-bronze-dragon,Adult Bronze Dragon,dragon,76,212,19,25,10,23,13000,False,False,assets/monsters/adult_bronze_dragon.png,exact
+8,הרי הגעש,purple-worm,Purple Worm,monstrosity,76,247,18,28,7,22,13000,False,False,assets/monsters/purple_worm.png,approx
+8,הרי הגעש,marilith,Marilith,fiend,80,189,18,18,20,20,15000,True,False,assets/monsters/marilith.png,type_placeholder
+8,הרי הגעש,planetar,Planetar,celestial,80,200,19,24,20,24,15000,True,False,assets/monsters/planetar.png,type_placeholder
+8,הרי הגעש,iron-golem,Iron Golem,construct,80,210,20,24,9,20,15000,False,False,assets/monsters/iron_golem.png,exact
+8,הרי הגעש,adult-blue-dragon,Adult Blue Dragon,dragon,80,225,19,25,10,23,15000,False,False,assets/monsters/adult_blue_dragon.png,exact
+8,הרי הגעש,adult-silver-dragon,Adult Silver Dragon,dragon,80,243,19,27,10,25,15000,False,True,assets/monsters/adult_silver_dragon.png,exact
+9,ממלכת השדים,androsphinx,Androsphinx,monstrosity,81,199,17,22,10,20,18000,False,False,assets/monsters/androsphinx.png,type_placeholder
+9,ממלכת השדים,adult-gold-dragon,Adult Gold Dragon,dragon,81,256,19,27,14,25,18000,False,False,assets/monsters/adult_gold_dragon.png,exact
+9,ממלכת השדים,adult-red-dragon,Adult Red Dragon,dragon,81,256,19,27,10,25,18000,False,False,assets/monsters/adult_red_dragon.png,exact
+9,ממלכת השדים,dragon-turtle,Dragon Turtle,dragon,81,341,20,25,10,20,18000,False,False,assets/monsters/dragon_turtle.png,exact
+9,ממלכת השדים,balor,Balor,fiend,87,262,19,26,15,22,22000,False,False,assets/monsters/balor.png,type_placeholder
+9,ממלכת השדים,ancient-brass-dragon,Ancient Brass Dragon,dragon,90,297,20,27,10,25,25000,True,False,assets/monsters/ancient_brass_dragon.png,exact
+9,ממלכת השדים,pit-fiend,Pit Fiend,fiend,90,300,19,26,14,24,25000,False,False,assets/monsters/pit_fiend.png,exact
+9,ממלכת השדים,ancient-white-dragon,Ancient White Dragon,dragon,90,333,20,26,10,26,25000,False,True,assets/monsters/ancient_white_dragon.png,exact
+10,ממלכת האלים,lich,Lich,undead,91,135,17,11,16,16,33000,False,False,assets/monsters/lich.png,exact
+10,ממלכת האלים,solar,Solar,celestial,91,243,21,26,22,26,33000,False,False,assets/monsters/solar.png,type_placeholder
+10,ממלכת האלים,ancient-copper-dragon,Ancient Copper Dragon,dragon,91,350,21,27,12,25,33000,False,False,assets/monsters/ancient_copper_dragon.png,exact
+10,ממלכת האלים,ancient-black-dragon,Ancient Black Dragon,dragon,91,367,22,27,14,25,33000,False,False,assets/monsters/ancient_black_dragon.png,exact
+10,ממלכת האלים,ancient-green-dragon,Ancient Green Dragon,dragon,92,385,21,27,12,25,41000,False,False,assets/monsters/ancient_green_dragon.png,exact
+10,ממלכת האלים,ancient-bronze-dragon,Ancient Bronze Dragon,dragon,92,444,22,29,10,27,41000,False,False,assets/monsters/ancient_bronze_dragon.png,exact
+10,ממלכת האלים,kraken,Kraken,monstrosity,93,472,18,30,11,25,50000,False,False,assets/monsters/kraken.png,type_placeholder
+10,ממלכת האלים,ancient-blue-dragon,Ancient Blue Dragon,dragon,93,481,22,29,10,27,50000,False,False,assets/monsters/ancient_blue_dragon.png,exact
+10,ממלכת האלים,ancient-silver-dragon,Ancient Silver Dragon,dragon,93,487,22,30,10,29,50000,False,False,assets/monsters/ancient_silver_dragon.png,exact
+10,ממלכת האלים,ancient-gold-dragon,Ancient Gold Dragon,dragon,100,546,22,30,14,29,62000,False,True,assets/monsters/ancient_gold_dragon.png,exact
+10,ממלכת האלים,ancient-red-dragon,Ancient Red Dragon,dragon,94,546,22,30,10,29,62000,True,False,assets/monsters/ancient_red_dragon.png,exact
+10,ממלכת האלים,tarrasque,Tarrasque,monstrosity,100,676,25,30,11,30,155000,True,False,assets/monsters/tarrasque.png,type_placeholder

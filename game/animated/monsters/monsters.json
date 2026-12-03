@@ -1,0 +1,683 @@
+{
+ "skeleton_warrior": {
+  "name_he": "שלד לוחם",
+  "kind": "humanoid",
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/skeleton_warrior/walk.png",
+    "frames": 9,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "attack": {
+    "file": "assets/animated/monsters/skeleton_warrior/attack.png",
+    "frames": 6,
+    "fps": 12,
+    "loop": false,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "death": {
+    "file": "assets/animated/monsters/skeleton_warrior/death.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": false,
+    "directional": false,
+    "frameWidth": 192,
+    "frameHeight": 192
+   }
+  }
+ },
+ "goblin": {
+  "name_he": "גובלין",
+  "kind": "humanoid",
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/goblin/walk.png",
+    "frames": 9,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "attack": {
+    "file": "assets/animated/monsters/goblin/attack.png",
+    "frames": 6,
+    "fps": 12,
+    "loop": false,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "death": {
+    "file": "assets/animated/monsters/goblin/death.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": false,
+    "directional": false,
+    "frameWidth": 192,
+    "frameHeight": 192
+   }
+  }
+ },
+ "orc_warrior": {
+  "name_he": "לוחם אורק",
+  "kind": "humanoid",
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/orc_warrior/walk.png",
+    "frames": 9,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "attack": {
+    "file": "assets/animated/monsters/orc_warrior/attack.png",
+    "frames": 6,
+    "fps": 12,
+    "loop": false,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "death": {
+    "file": "assets/animated/monsters/orc_warrior/death.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": false,
+    "directional": false,
+    "frameWidth": 192,
+    "frameHeight": 192
+   }
+  }
+ },
+ "lizardman": {
+  "name_he": "איש לטאה",
+  "kind": "humanoid",
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/lizardman/walk.png",
+    "frames": 9,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "attack": {
+    "file": "assets/animated/monsters/lizardman/attack.png",
+    "frames": 6,
+    "fps": 12,
+    "loop": false,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "death": {
+    "file": "assets/animated/monsters/lizardman/death.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": false,
+    "directional": false,
+    "frameWidth": 192,
+    "frameHeight": 192
+   }
+  }
+ },
+ "minotaur": {
+  "name_he": "מינוטאור",
+  "kind": "humanoid",
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/minotaur/walk.png",
+    "frames": 9,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "attack": {
+    "file": "assets/animated/monsters/minotaur/attack.png",
+    "frames": 6,
+    "fps": 12,
+    "loop": false,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "death": {
+    "file": "assets/animated/monsters/minotaur/death.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": false,
+    "directional": false,
+    "frameWidth": 192,
+    "frameHeight": 192
+   }
+  }
+ },
+ "troll": {
+  "name_he": "טרול",
+  "kind": "humanoid",
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/troll/walk.png",
+    "frames": 9,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "attack": {
+    "file": "assets/animated/monsters/troll/attack.png",
+    "frames": 6,
+    "fps": 12,
+    "loop": false,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "death": {
+    "file": "assets/animated/monsters/troll/death.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": false,
+    "directional": false,
+    "frameWidth": 192,
+    "frameHeight": 192
+   }
+  }
+ },
+ "boarman": {
+  "name_he": "איש חזיר בר",
+  "kind": "humanoid",
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/boarman/walk.png",
+    "frames": 9,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "attack": {
+    "file": "assets/animated/monsters/boarman/attack.png",
+    "frames": 6,
+    "fps": 12,
+    "loop": false,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "death": {
+    "file": "assets/animated/monsters/boarman/death.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": false,
+    "directional": false,
+    "frameWidth": 192,
+    "frameHeight": 192
+   }
+  }
+ },
+ "vampire": {
+  "name_he": "ערפד",
+  "kind": "humanoid",
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/vampire/walk.png",
+    "frames": 9,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "attack": {
+    "file": "assets/animated/monsters/vampire/attack.png",
+    "frames": 6,
+    "fps": 12,
+    "loop": false,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "death": {
+    "file": "assets/animated/monsters/vampire/death.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": false,
+    "directional": false,
+    "frameWidth": 192,
+    "frameHeight": 192
+   }
+  }
+ },
+ "zombie": {
+  "name_he": "זומבי",
+  "kind": "humanoid",
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/zombie/walk.png",
+    "frames": 9,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "attack": {
+    "file": "assets/animated/monsters/zombie/attack.png",
+    "frames": 6,
+    "fps": 12,
+    "loop": false,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "death": {
+    "file": "assets/animated/monsters/zombie/death.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": false,
+    "directional": false,
+    "frameWidth": 192,
+    "frameHeight": 192
+   }
+  }
+ },
+ "ratman": {
+  "name_he": "איש עכברוש",
+  "kind": "humanoid",
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/ratman/walk.png",
+    "frames": 9,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "attack": {
+    "file": "assets/animated/monsters/ratman/attack.png",
+    "frames": 6,
+    "fps": 12,
+    "loop": false,
+    "directional": true,
+    "frameWidth": 192,
+    "frameHeight": 192
+   },
+   "death": {
+    "file": "assets/animated/monsters/ratman/death.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": false,
+    "directional": false,
+    "frameWidth": 192,
+    "frameHeight": 192
+   }
+  }
+ },
+ "bat": {
+  "name_he": "עטלף",
+  "kind": "creature",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/bat/walk.png",
+    "frames": 7,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 64,
+    "frameHeight": 64
+   }
+  },
+  "frameWidth": 64,
+  "frameHeight": 64
+ },
+ "slime": {
+  "name_he": "רפש",
+  "kind": "creature",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/slime/walk.png",
+    "frames": 8,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 64,
+    "frameHeight": 64
+   }
+  },
+  "frameWidth": 64,
+  "frameHeight": 64
+ },
+ "eyeball": {
+  "name_he": "עין מרחפת",
+  "kind": "creature",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/eyeball/walk.png",
+    "frames": 7,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 64,
+    "frameHeight": 64
+   }
+  },
+  "frameWidth": 64,
+  "frameHeight": 64
+ },
+ "snake": {
+  "name_he": "נחש",
+  "kind": "creature",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/snake/walk.png",
+    "frames": 7,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 64,
+    "frameHeight": 64
+   }
+  },
+  "frameWidth": 64,
+  "frameHeight": 64
+ },
+ "ghost": {
+  "name_he": "רוח רפאים",
+  "kind": "creature",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/ghost/walk.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 64,
+    "frameHeight": 64
+   }
+  },
+  "frameWidth": 64,
+  "frameHeight": 64
+ },
+ "giant_bee": {
+  "name_he": "דבורת ענק",
+  "kind": "creature",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/giant_bee/walk.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 32,
+    "frameHeight": 32
+   }
+  },
+  "frameWidth": 32,
+  "frameHeight": 32
+ },
+ "big_worm": {
+  "name_he": "תולעת ענק",
+  "kind": "creature",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/big_worm/walk.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 64,
+    "frameHeight": 64
+   }
+  },
+  "frameWidth": 64,
+  "frameHeight": 64
+ },
+ "pumpkin_king": {
+  "name_he": "מלך הדלעות",
+  "kind": "creature",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/pumpkin_king/walk.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 64,
+    "frameHeight": 64
+   }
+  },
+  "frameWidth": 64,
+  "frameHeight": 64
+ },
+ "man_eater_flower": {
+  "name_he": "פרח טורף",
+  "kind": "creature",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/man_eater_flower/walk.png",
+    "frames": 6,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 128,
+    "frameHeight": 128
+   }
+  },
+  "frameWidth": 128,
+  "frameHeight": 128
+ },
+ "stone_golem": {
+  "name_he": "גולם אבן",
+  "kind": "creature",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/stone_golem/walk.png",
+    "frames": 7,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 64,
+    "frameHeight": 64
+   },
+   "attack": {
+    "file": "assets/animated/monsters/stone_golem/attack.png",
+    "frames": 7,
+    "fps": 12,
+    "loop": false,
+    "directional": true,
+    "frameWidth": 64,
+    "frameHeight": 96
+   }
+  },
+  "frameWidth": 64,
+  "frameHeight": 64
+ },
+ "imp": {
+  "name_he": "אימפ",
+  "kind": "creature",
+  "rows": {
+   "up": 0,
+   "left": 1,
+   "down": 2,
+   "right": 3
+  },
+  "animations": {
+   "walk": {
+    "file": "assets/animated/monsters/imp/walk.png",
+    "frames": 4,
+    "fps": 9,
+    "loop": true,
+    "directional": true,
+    "frameWidth": 64,
+    "frameHeight": 64
+   },
+   "attack": {
+    "file": "assets/animated/monsters/imp/attack.png",
+    "frames": 4,
+    "fps": 12,
+    "loop": false,
+    "directional": true,
+    "frameWidth": 64,
+    "frameHeight": 64
+   }
+  },
+  "frameWidth": 64,
+  "frameHeight": 64
+ }
+}
