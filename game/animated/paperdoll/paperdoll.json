@@ -1,0 +1,152 @@
+{
+ "frameWidth": 192,
+ "frameHeight": 192,
+ "rows": {
+  "up": 0,
+  "left": 1,
+  "down": 2,
+  "right": 3
+ },
+ "anims": {
+  "walk": {
+   "frames": 9,
+   "directional": true
+  },
+  "slash": {
+   "frames": 6,
+   "directional": true
+  },
+  "spellcast": {
+   "frames": 7,
+   "directional": true
+  },
+  "hurt": {
+   "frames": 6,
+   "directional": false
+  }
+ },
+ "base": [
+  "human_male",
+  "human_female",
+  "elf_male",
+  "elf_female",
+  "dwarf_male",
+  "dwarf_female",
+  "orc_male",
+  "orc_female",
+  "draconian_male",
+  "draconian_female"
+ ],
+ "gear": {
+  "helmet": {
+   "male": [
+    "walk",
+    "slash",
+    "spellcast",
+    "hurt"
+   ],
+   "female": [
+    "walk",
+    "slash",
+    "spellcast",
+    "hurt"
+   ]
+  },
+  "armor": {
+   "male": [
+    "walk",
+    "slash",
+    "spellcast",
+    "hurt"
+   ],
+   "female": [
+    "walk",
+    "slash",
+    "spellcast",
+    "hurt"
+   ]
+  },
+  "gloves": {
+   "male": [
+    "walk",
+    "slash",
+    "spellcast",
+    "hurt"
+   ],
+   "female": [
+    "walk",
+    "slash",
+    "spellcast",
+    "hurt"
+   ]
+  },
+  "boots": {
+   "male": [
+    "walk",
+    "slash",
+    "spellcast",
+    "hurt"
+   ],
+   "female": [
+    "walk",
+    "slash",
+    "spellcast",
+    "hurt"
+   ]
+  },
+  "shield_bg": {
+   "male": [
+    "walk",
+    "slash",
+    "spellcast",
+    "hurt"
+   ],
+   "female": [
+    "walk",
+    "slash",
+    "spellcast",
+    "hurt"
+   ]
+  },
+  "shield_fg": {
+   "male": [
+    "walk",
+    "slash",
+    "spellcast",
+    "hurt"
+   ],
+   "female": [
+    "walk",
+    "slash",
+    "spellcast",
+    "hurt"
+   ]
+  },
+  "weapon": {
+   "sword": [
+    "bg_walk",
+    "fg_walk",
+    "bg_hurt",
+    "fg_hurt",
+    "bg_slash",
+    "fg_slash"
+   ],
+   "mace": [
+    "bg_walk",
+    "fg_walk",
+    "bg_hurt",
+    "fg_hurt",
+    "bg_slash",
+    "fg_slash"
+   ],
+   "staff": [
+    "bg_walk",
+    "fg_walk",
+    "bg_hurt",
+    "fg_hurt",
+    "bg_spellcast",
+    "fg_spellcast"
+   ]
+  }
+ }
+}

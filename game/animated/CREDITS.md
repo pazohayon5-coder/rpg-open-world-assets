@@ -178,3 +178,10 @@ Tints for goblin/orc/lizardman/etc. bodies were applied by this project. Per lay
 - Authors: ElizaWy; walk and down by JaidynReiman
 - Licenses: OGA-BY 3.0
 - Sources: https://github.com/ElizaWy/LPC/tree/main/Characters/Props/Sword%2001%20-%20Arming%20Sword https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+## Paperdoll layers (game/animated/paperdoll/)
+
+Built from the same LPC generator layers as above (bodies, human/orc/lizard heads, elven ears, basic beard,
+plain/long hair, plate armour, greathelm, gloves, crusader shield, arming sword, mace, simple staff).
+Gear layers were converted to grayscale by this project so the game can tint them per material.
+Same licenses and authors as the matching layer groups listed above (CC-BY-SA 3.0 / GPL 3.0 / OGA-BY 3.0).
