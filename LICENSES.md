@@ -34,3 +34,8 @@ Ninja Adventure (Pixel-boy, CC0) can be redistributed freely: https://pixel-boy.
 Hero and monster sprite sheets built from the Liberated Pixel Cup character generator and OpenGameArt LPC monster packs.
 License: CC-BY-SA 3.0 / GPL 3.0 (some layers also OGA-BY 3.0). Attribution is required: the full per-layer author list is in
 `src/assets/game/animated/CREDITS.md`. Show those credits in the game (for example a Credits screen).
+
+## Detailed heroes and monsters (game/flare/)
+
+From the Flare open-source RPG (https://flarerpg.org), repacked as WebP atlases.
+License: CC-BY-SA 3.0. Attribution is required: the author list is in `game/flare/CREDITS.md`.
